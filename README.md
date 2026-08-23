@@ -23,8 +23,8 @@ Users should be able to:
 
 ### Screenshot
 
-![](../fm_n_four-card-feature-section-master/screenshots/desktop.png)
-![](../fm_n_four-card-feature-section-master/screenshots/mobile.png)
+![](./screenshots/desktop.png)
+![](./screenshots/mobile.png)
 
 ### Links
 
